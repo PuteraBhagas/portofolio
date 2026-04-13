@@ -1,0 +1,109 @@
+{
+  "name": "Putera Bhagas",
+  "role": "Business Information System Student",
+  "tagline": "Hard-working and honest individual, willing to learn new skills. Identifies and develops opportunities actively and dynamically.",
+  "education": {
+    "degree": "Business Information System",
+    "institution": "Politeknik Negeri Malang",
+    "gpa": "3.74",
+    "semester": "5th Semester",
+    "period": "08/2023 – Present",
+    "location": "Malang, Indonesia"
+  },
+  "contact": {
+    "email": "p.bhagaswara@gmail.com",
+    "phone": "0811-3033-683",
+    "linkedin": "https://www.linkedin.com/in/puterabhagas/",
+    "location": "Jalan Bunga Widara 1 no 1, Kota Malang"
+  },
+  "skills": {
+    "technical": ["Laravel", "Google Colab", "Power BI", "Odoo", "GitHub", "MySQL", "Flutter & Dart", "PHP Native", "Python", "Machine Learning"],
+    "soft": ["Critical Thinking", "Easy Adaptable", "Teamwork", "Multitasking"]
+  },
+  "languages": [
+    { "name": "English", "level": "Intermediate" },
+    { "name": "Bahasa Indonesia", "level": "Native or Bilingual Proficiency" }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Human Resource Information System",
+      "subtitle": "HRIS — Laravel & Flutter",
+      "period": "08/2025 – 12/2025",
+      "description": "Cross-platform HRIS solution (Web & Mobile) to streamline employee management including attendance, leave, and overtime calculations.",
+      "highlights": [
+        "Mobile app with biometric check-in (Fingerprint/Face ID) and Geolocation-based attendance for WFO/WFA tracking",
+        "Integrated Xendit payment gateway for Pay-as-You-Go subscription billing",
+        "Comprehensive database for employee records, documents, and real-time attendance reports"
+      ],
+      "tech": ["Laravel", "Flutter", "MySQL", "Xendit API"],
+      "screenshot": null
+    },
+    {
+      "id": 2,
+      "title": "Digital Accreditation System",
+      "subtitle": "SIAKREDITASI — Laravel",
+      "period": "05/2025 – 06/2025",
+      "description": "Digital accreditation management system to automate and monitor institutional compliance with national and international standards.",
+      "highlights": [
+        "Automated collection and organization of faculty qualifications, research outputs, and institutional facilities",
+        "Workflow aligned with national and international accreditation standards",
+        "Promotes transparency and administrative efficiency"
+      ],
+      "tech": ["Laravel", "MySQL", "GitHub"],
+      "screenshot": null
+    },
+    {
+      "id": 3,
+      "title": "Student Achievement Selection System",
+      "subtitle": "SIMAPRES — PHP Native",
+      "period": "11/2024 – 12/2024",
+      "description": "Web-based application to streamline the selection process of outstanding students (Mawapres) at the university.",
+      "highlights": [
+        "Comprehensive tracking for hard skills (academic) and soft skills (co-curricular/extracurricular)",
+        "Helps foster achievement-oriented culture by monitoring and rewarding student potential"
+      ],
+      "tech": ["PHP Native", "MySQL"],
+      "screenshot": null
+    },
+    {
+      "id": 4,
+      "title": "Student Admission Validation System",
+      "subtitle": "Python & Machine Learning",
+      "period": "2024",
+      "description": "Selection system using SAW method and Collaborative Filtering to determine eligibility of prospective students.",
+      "highlights": [
+        "SAW (Simple Additive Weighting) decision method",
+        "Collaborative Filtering for candidate recommendations"
+      ],
+      "tech": ["Python", "Machine Learning", "Data Analysis"],
+      "screenshot": null
+    },
+    {
+      "id": 5,
+      "title": "PC Hardware Expert System",
+      "subtitle": "Knowledge-Based System — Python",
+      "period": "2024",
+      "description": "Expert system to diagnose hardware failures in PCs and laptops using backward chaining inference engine.",
+      "highlights": [
+        "Knowledge-Based system with backward chaining logic",
+        "Diagnoses failures across CPU, RAM, storage, and peripherals"
+      ],
+      "tech": ["Python", "Inference Engine", "Backward Chaining"],
+      "screenshot": null
+    },
+    {
+      "id": 6,
+      "title": "Hadoop Cluster Setup",
+      "subtitle": "Big Data Infrastructure",
+      "period": "2024",
+      "description": "4-node Hadoop cluster implementation (1 NameNode, 3 DataNodes) for big data management and storage optimization.",
+      "highlights": [
+        "HDFS distributed storage across 4 nodes",
+        "Optimized for big data processing and management"
+      ],
+      "tech": ["HDFS", "Hadoop", "Big Data", "Infrastructure"],
+      "screenshot": null
+    }
+  ]
+}
